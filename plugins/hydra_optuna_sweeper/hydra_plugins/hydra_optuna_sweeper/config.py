@@ -50,6 +50,8 @@ class TPESamplerConfig(SamplerConfig):
     n_startup_trials: int = 10
     n_ei_candidates: int = 24
     multivariate: bool = False
+    group: bool = False
+    constant_liar: bool = False
 
 
 @dataclass
